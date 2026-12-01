@@ -95,7 +95,7 @@ My research interests sit at the intersection of **homoglyph attacks, authentica
 - 🔡 Homoglyph & Unicode Display Name Bypass research
 - 🐞 Business logic flaws, OTP bypass, authentication misconfigurations
 - 🔓 CORS, XSS, IDOR, access control & API security testing
-- 🎖️ Hall of Fame: **Google, Adobe, Sony, Comcast, Ferrari, UNESCO, HP, Oxford University**
+- 🎖️ Hall of Fame: **Adobe, Sony, Comcast, Ferrari, UNESCO, HP, Oxford University**
 - 🐱 HackerOne: [@icecream23](https://hackerone.com/icecream23)
 
 ### 🛠️ Open Source Security Tools
